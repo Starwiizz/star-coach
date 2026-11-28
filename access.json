@@ -19,17 +19,17 @@
     ]
   },
   "dev": {
-    "version": "4.7.47",
-    "code": 40747,
-    "build": "b335",
-    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.47/star-coach.apk",
-    "sha256": "ebb8dec052910be86a5323853336ac35285d6e8db61fcad2508c8705da27d000",
+    "version": "4.7.48",
+    "code": 40748,
+    "build": "b336",
+    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.48/star-coach.apk",
+    "sha256": "64ca34abbf2a4d7d8372290f4cc19686d7b6979fc2c71b2ddc0dd31007b52ec3",
     "notes": [
+      "Semaine de ton défi : le footing de la veille est raccourci partout, dans Programme aussi.",
+      "Textes du club : les apostrophes s’affichent correctement partout (Accueil, détail des séances).",
       "Semaine de ton défi : ta semaine habituelle, club compris ; les séances dures et le renfo jambes des derniers jours sont barrés avec la raison, et tu gardes un footing court la veille.",
       "Jamais de renfo jambes la veille d’une course, même d’entraînement.",
-      "Quand ton club prévoit une séance à part pour les coureurs d’une course, l’appli garde celle qui te concerne ; celle prévue pour ta course n’est pas barrée.",
-      "Séance du club qui change selon la VMA : l’appli garde celle de ta VMA, sans couper le texte.",
-      "VO2max : d’après ton test VMA quand tu en as un ; tes chronos servent à tes prévisions de course."
+      "Quand ton club prévoit une séance à part pour les coureurs d’une course, l’appli garde celle qui te concerne ; celle prévue pour ta course n’est pas barrée."
     ]
   },
   "ouvert": true,
