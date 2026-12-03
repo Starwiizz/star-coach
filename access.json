@@ -19,17 +19,17 @@
     ]
   },
   "dev": {
-    "version": "4.7.49",
-    "code": 40749,
-    "build": "b337",
-    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.49/star-coach.apk",
-    "sha256": "f72f9aa379235eb9120170f88e020c6e5bfcee6c45e75189025f9d629df286d6",
+    "version": "4.7.50",
+    "code": 40750,
+    "build": "b338",
+    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.50/star-coach.apk",
+    "sha256": "387b0f305d4b97e011a627ddc8d1929a94d790483a78f14307b51dc0a215ee5b",
     "notes": [
+      "La semaine qui suit une course longue, quand tout ce qui se court est barré, s’affiche de nouveau correctement, sans objectif de kilomètres.",
+      "Le jour où ton coach barre la séance dure et écrit un footing à la place, ton activité est jugée contre ce footing.",
+      "Comptes rendus : quand un effort prévu n’est pas retrouvé dans ta courbe, l’appli le dit au lieu de le passer sous silence.",
       "Jour de course : l’activité de ta course est reconnue toute seule, sans question, avec son compte rendu de course.",
-      "Séances du club : l’appli lit la séance en entier et dans l’ordre (blocs dans des blocs, deux séries qui se suivent, efforts à des allures différentes) et l’écrit en clair sur la page de la séance.",
-      "Le footing que ton club écrit avant les efforts est ton échauffement : l’appli n’en ajoute plus un second.",
-      "Comptes rendus : une seconde lecture retrouve tes efforts même si tu en sautes un au milieu ; les deux lectures sont comparées et la plus sûre est gardée.",
-      "Un effort prévu trop proche de ton allure de footing pour se voir dans ta courbe est dit « pas mesurable », jamais « non fait » ; le bouton tour permet de le mesurer."
+      "Séances du club : l’appli lit la séance en entier et dans l’ordre (blocs dans des blocs, deux séries qui se suivent, efforts à des allures différentes) et l’écrit en clair sur la page de la séance."
     ]
   },
   "ouvert": true,
