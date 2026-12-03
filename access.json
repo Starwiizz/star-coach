@@ -6,16 +6,16 @@
   ],
   "revoked": [],
   "latest": {
-    "version": "4.7.50",
-    "code": 40750,
-    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.50/star-coach.apk",
-    "sha256": "387b0f305d4b97e011a627ddc8d1929a94d790483a78f14307b51dc0a215ee5b",
+    "version": "4.7.51",
+    "code": 40751,
+    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.51/star-coach.apk",
+    "sha256": "f41ea43aa308dd9c605c370fe280a649e43b98ede3b314dd3adf2ef1ae9743d1",
     "notes": [
-      "La semaine qui suit une course longue, quand tout ce qui se court est barré, s’affiche de nouveau correctement, sans objectif de kilomètres.",
-      "Le jour où ton coach barre la séance dure et écrit un footing à la place, ton activité est jugée contre ce footing.",
-      "Comptes rendus : quand un effort prévu n’est pas retrouvé dans ta courbe, l’appli le dit au lieu de le passer sous silence.",
-      "Jour de course : l’activité de ta course est reconnue toute seule, sans question, avec son compte rendu de course.",
-      "Séances du club : l’appli lit la séance en entier et dans l’ordre (blocs dans des blocs, deux séries qui se suivent, efforts à des allures différentes) et l’écrit en clair sur la page de la séance."
+      "Envoyer sur ma montre : la séance part en blocs. Tu es libre jusqu’à ton appui sur le bouton tour, qui lance le premier bloc ; il n’y a plus d’échauffement ni de retour au calme sur la montre.",
+      "Envoyer sur ma montre : entre deux blocs, tu choisis Auto (la montre lance le bloc suivant seule) ou Tour (elle attend ton appui sur le bouton tour).",
+      "Envoyer sur ma montre : une séance du club avec des blocs dans des blocs (6 × 30/30, puis 800 m, puis 200 m, le tout deux fois) part en entier, chaque récup à sa place.",
+      "Le bouton « Envoyer sur ma montre » existe aussi sur les séances de qualité de ton programme (seuil, VMA, allure de course).",
+      "Séance du club prévue différemment selon la course que tu prépares (« Si Bastérou… ») : la page de la séance montre la tienne, jamais celle des autres coureurs ni les deux mêlées."
     ]
   },
   "dev": {
