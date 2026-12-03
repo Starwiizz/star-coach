@@ -19,17 +19,17 @@
     ]
   },
   "dev": {
-    "version": "4.7.48",
-    "code": 40748,
-    "build": "b336",
-    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.48/star-coach.apk",
-    "sha256": "64ca34abbf2a4d7d8372290f4cc19686d7b6979fc2c71b2ddc0dd31007b52ec3",
+    "version": "4.7.49",
+    "code": 40749,
+    "build": "b337",
+    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.49/star-coach.apk",
+    "sha256": "f72f9aa379235eb9120170f88e020c6e5bfcee6c45e75189025f9d629df286d6",
     "notes": [
-      "Semaine de ton défi : le footing de la veille est raccourci partout, dans Programme aussi.",
-      "Textes du club : les apostrophes s’affichent correctement partout (Accueil, détail des séances).",
-      "Semaine de ton défi : ta semaine habituelle, club compris ; les séances dures et le renfo jambes des derniers jours sont barrés avec la raison, et tu gardes un footing court la veille.",
-      "Jamais de renfo jambes la veille d’une course, même d’entraînement.",
-      "Quand ton club prévoit une séance à part pour les coureurs d’une course, l’appli garde celle qui te concerne ; celle prévue pour ta course n’est pas barrée."
+      "Jour de course : l’activité de ta course est reconnue toute seule, sans question, avec son compte rendu de course.",
+      "Séances du club : l’appli lit la séance en entier et dans l’ordre (blocs dans des blocs, deux séries qui se suivent, efforts à des allures différentes) et l’écrit en clair sur la page de la séance.",
+      "Le footing que ton club écrit avant les efforts est ton échauffement : l’appli n’en ajoute plus un second.",
+      "Comptes rendus : une seconde lecture retrouve tes efforts même si tu en sautes un au milieu ; les deux lectures sont comparées et la plus sûre est gardée.",
+      "Un effort prévu trop proche de ton allure de footing pour se voir dans ta courbe est dit « pas mesurable », jamais « non fait » ; le bouton tour permet de le mesurer."
     ]
   },
   "ouvert": true,
