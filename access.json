@@ -6,16 +6,16 @@
   ],
   "revoked": [],
   "latest": {
-    "version": "4.7.51",
-    "code": 40751,
-    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.51/star-coach.apk",
-    "sha256": "f41ea43aa308dd9c605c370fe280a649e43b98ede3b314dd3adf2ef1ae9743d1",
+    "version": "4.7.52",
+    "code": 40752,
+    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.52/star-coach.apk",
+    "sha256": "61c26d2fb9f4a55b4cf935b94c1929cf92f0d180c385a945c0d1470c5751a84a",
     "notes": [
-      "Envoyer sur ma montre : la séance part en blocs. Tu es libre jusqu’à ton appui sur le bouton tour, qui lance le premier bloc ; il n’y a plus d’échauffement ni de retour au calme sur la montre.",
-      "Envoyer sur ma montre : entre deux blocs, tu choisis Auto (la montre lance le bloc suivant seule) ou Tour (elle attend ton appui sur le bouton tour).",
-      "Envoyer sur ma montre : une séance du club avec des blocs dans des blocs (6 × 30/30, puis 800 m, puis 200 m, le tout deux fois) part en entier, chaque récup à sa place.",
-      "Le bouton « Envoyer sur ma montre » existe aussi sur les séances de qualité de ton programme (seuil, VMA, allure de course).",
-      "Séance du club prévue différemment selon la course que tu prépares (« Si Bastérou… ») : la page de la séance montre la tienne, jamais celle des autres coureurs ni les deux mêlées."
+      "Comptes rendus : quand tu réponds « footing » (ou EF, récup, j’ai marché…), l’appli fait le compte rendu d’un footing, au kilomètre, et dit « Footing à la place de la séance prévue ».",
+      "Les accélérations ou lignes droites que tu cites dans ta réponse sont retrouvées dans ta courbe, avec leur durée et leur allure.",
+      "Plus jamais d’« efforts » plus lents que ton allure d’endurance : une sortie avec des pauses ou de la marche n’est plus lue comme du fractionné. Une dernière répétition plus lente compte toujours.",
+      "Nouveaux mots compris dans tes réponses et dans les séances écrites : « 8 x 400 », « 6 fois 1000 », « 30/30 x 10 », « 1000-800-600-400-200 », « 10 côtes de 30 secondes », récup « 1'30 » ou « 30'' ».",
+      "Version de test : l’envoi de ta sauvegarde chiffrée au développeur est activé d’avance, pour pouvoir corriger l’appli. Tu peux le couper dans Réglages → Mes données."
     ]
   },
   "dev": {
