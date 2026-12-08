@@ -6,16 +6,16 @@
   ],
   "revoked": [],
   "latest": {
-    "version": "4.7.52",
-    "code": 40752,
-    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.52/star-coach.apk",
-    "sha256": "61c26d2fb9f4a55b4cf935b94c1929cf92f0d180c385a945c0d1470c5751a84a",
+    "version": "4.7.53",
+    "code": 40753,
+    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.53/star-coach.apk",
+    "sha256": "32a01957eefd5d9f962f5bbd44019117464962ee973885576c23707509a8ecc5",
     "notes": [
-      "Comptes rendus : quand tu réponds « footing » (ou EF, récup, j’ai marché…), l’appli fait le compte rendu d’un footing, au kilomètre, et dit « Footing à la place de la séance prévue ».",
-      "Les accélérations ou lignes droites que tu cites dans ta réponse sont retrouvées dans ta courbe, avec leur durée et leur allure.",
-      "Plus jamais d’« efforts » plus lents que ton allure d’endurance : une sortie avec des pauses ou de la marche n’est plus lue comme du fractionné. Une dernière répétition plus lente compte toujours.",
-      "Nouveaux mots compris dans tes réponses et dans les séances écrites : « 8 x 400 », « 6 fois 1000 », « 30/30 x 10 », « 1000-800-600-400-200 », « 10 côtes de 30 secondes », récup « 1'30 » ou « 30'' ».",
-      "Version de test : l’envoi de ta sauvegarde chiffrée au développeur est activé d’avance, pour pouvoir corriger l’appli. Tu peux le couper dans Réglages → Mes données."
+      "Compte rendu d’une course : ton temps officiel, l’écart avec le temps prévu (le même que sur la page de la course), ton record, la distance de ta montre, et ta course d’avant sur la même distance.",
+      "Une sortie partie loin de ton heure habituelle du club (le matin d’un jour de club du soir) n’est plus lue comme la séance du club : le compte rendu dit ce que tu as vraiment fait.",
+      "Cardio qui chute d’un coup pendant un arrêt : l’appli le signale en tête du compte rendu, et te conseille d’en parler à un médecin si tu as senti ton cardio s’emballer.",
+      "Le texte de ton coach n’est plus perdu pour un seul chiffre : seule la phrase qui le cite est retirée. Il ne dit jamais « rien d’inquiétant » quand ton cardio a fait un écart à l’arrêt.",
+      "Séance du club : « conforme » n’est plus jamais écrit quand une partie seulement des efforts prévus a été retrouvée (par exemple 1 sur 16)."
     ]
   },
   "dev": {
