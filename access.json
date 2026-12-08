@@ -6,16 +6,16 @@
   ],
   "revoked": [],
   "latest": {
-    "version": "4.7.53",
-    "code": 40753,
-    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.53/star-coach.apk",
-    "sha256": "32a01957eefd5d9f962f5bbd44019117464962ee973885576c23707509a8ecc5",
+    "version": "4.7.54",
+    "code": 40754,
+    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.54/star-coach.apk",
+    "sha256": "ebecd648dcc31f426cf3e4ec196012432b7c0351b8e59b2b0aa5bc55356286e7",
     "notes": [
+      "Une sortie sans aucun effort un jour de séance est reconnue comme un footing à la place de la séance prévue : plus de « 1 effort sur 16 » ni de question, et plus le nom « Club ».",
+      "Quand tu réponds deux fois en décrivant tes efforts (« 2 blocs de 7 × 30\" »), l’appli garde ta dernière réponse au lieu d’additionner les deux.",
       "Compte rendu d’une course : ton temps officiel, l’écart avec le temps prévu (le même que sur la page de la course), ton record, la distance de ta montre, et ta course d’avant sur la même distance.",
       "Une sortie partie loin de ton heure habituelle du club (le matin d’un jour de club du soir) n’est plus lue comme la séance du club : le compte rendu dit ce que tu as vraiment fait.",
-      "Cardio qui chute d’un coup pendant un arrêt : l’appli le signale en tête du compte rendu, et te conseille d’en parler à un médecin si tu as senti ton cardio s’emballer.",
-      "Le texte de ton coach n’est plus perdu pour un seul chiffre : seule la phrase qui le cite est retirée. Il ne dit jamais « rien d’inquiétant » quand ton cardio a fait un écart à l’arrêt.",
-      "Séance du club : « conforme » n’est plus jamais écrit quand une partie seulement des efforts prévus a été retrouvée (par exemple 1 sur 16)."
+      "Cardio qui chute d’un coup pendant un arrêt : l’appli le signale en tête du compte rendu, et te conseille d’en parler à un médecin si tu as senti ton cardio s’emballer."
     ]
   },
   "dev": {
