@@ -19,17 +19,17 @@
     ]
   },
   "dev": {
-    "version": "4.7.54",
-    "code": 40754,
-    "build": "b342",
-    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.54/star-coach.apk",
-    "sha256": "ebecd648dcc31f426cf3e4ec196012432b7c0351b8e59b2b0aa5bc55356286e7",
+    "version": "4.7.55",
+    "code": 40755,
+    "build": "b343",
+    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.55/star-coach.apk",
+    "sha256": "083b8c03ac17f7f67b69716da98aa64e6cd3ac89e36e131e47a38160ef9f217a",
     "notes": [
-      "Une sortie sans aucun effort un jour de séance est reconnue comme un footing à la place de la séance prévue : plus de « 1 effort sur 16 » ni de question, et plus le nom « Club ».",
-      "Quand tu réponds deux fois en décrivant tes efforts (« 2 blocs de 7 × 30\" »), l’appli garde ta dernière réponse au lieu d’additionner les deux.",
-      "Compte rendu d’une course : ton temps officiel, l’écart avec le temps prévu (le même que sur la page de la course), ton record, la distance de ta montre, et ta course d’avant sur la même distance.",
-      "Une sortie partie loin de ton heure habituelle du club (le matin d’un jour de club du soir) n’est plus lue comme la séance du club : le compte rendu dit ce que tu as vraiment fait.",
-      "Cardio qui chute d’un coup pendant un arrêt : l’appli le signale en tête du compte rendu, et te conseille d’en parler à un médecin si tu as senti ton cardio s’emballer."
+      "Nouveau coach : tous les chiffres (programme, allures, prévisions, comptes rendus) viennent d’un seul calcul, le même sur chaque écran.",
+      "Prévision de course stable : elle ne bouge plus chaque matin, seulement après une sortie, une course, un changement de ton profil ou à une étape datée, avec la raison.",
+      "Comptes rendus : séries d’efforts mieux lues (premier et dernier effort, récups, échauffement enregistré à part). « Je ne sais pas » ne donne plus de jugement de footing.",
+      "Club : plannings lus case par case, avec l’allure écrite par le club. Un jour à deux programmes ou « si pas de compétition » : tu choisis ta séance.",
+      "Club : « Pas d’entraînement » n’est plus pris pour une séance ; une compétition du club où tu n’es pas inscrit est une simple information."
     ]
   },
   "ouvert": true,
