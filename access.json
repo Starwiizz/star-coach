@@ -19,17 +19,17 @@
     ]
   },
   "dev": {
-    "version": "4.7.56",
-    "code": 40756,
-    "build": "b344",
-    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.56/star-coach.apk",
-    "sha256": "e901a5e89adeb5ed422c1743be4da1ef6240f7fbfc8615be003ecb80323f9f19",
+    "version": "4.7.57",
+    "code": 40757,
+    "build": "b345",
+    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.57/star-coach.apk",
+    "sha256": "7de46ef60326f210170b337ed80b54eb51f55af76346ded6affc9ec3e0ac53ac",
     "notes": [
-      "Comptes rendus : tes anciennes séances gardent leur compte rendu et leur séance prévue, même sans leur détail seconde par seconde (gardé pour les 20 dernières). Ceux déjà perdus ne reviennent pas.",
-      "Un jour avec un renfo et une sortie : la sortie garde son compte rendu. Le prévu d’un jour ne change plus après ta séance.",
-      "Page d’une course : le profil de cette course (et plus celui d’une autre) ; la fenêtre « Tes chances » est remplie, avec ta barrière la plus serrée.",
-      "Assistant : « Lancer » n’est plus proposé quand ta sortie du jour est faite ; un renfo fait le matin ne le cache pas pour ta séance du soir.",
-      "« C’était une course » n’est plus proposé pour une course de ton programme. « Une course longue pour toi » seulement pour une course longue."
+      "Programme : ta sortie longue ne change plus d’un jour à l’autre sans raison ; l’objectif de la semaine est la somme des séances prévues.",
+      "Préparation : chaque semaine compte pareil ; un jour de repos ne fait plus baisser le pourcentage.",
+      "Après une course longue, Ma forme dit « Récupération » au lieu d’une alerte ; la course n’est plus comptée comme de l’intensité.",
+      "Pas de renfo jambes la semaine d’une course de plus de 15 km, ni 2 jours avant une plus courte. 2 à 3 jours de footings courts après un 10 km.",
+      "Club : « 95% VMA » écrit en allure, et ton groupe de VMA choisi seul. Un seul passage rapide : la sortie reste un « Footing »."
     ]
   },
   "ouvert": true,
