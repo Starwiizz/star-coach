@@ -19,17 +19,17 @@
     ]
   },
   "dev": {
-    "version": "4.7.55",
-    "code": 40755,
-    "build": "b343",
-    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.55/star-coach.apk",
-    "sha256": "083b8c03ac17f7f67b69716da98aa64e6cd3ac89e36e131e47a38160ef9f217a",
+    "version": "4.7.56",
+    "code": 40756,
+    "build": "b344",
+    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.56/star-coach.apk",
+    "sha256": "e901a5e89adeb5ed422c1743be4da1ef6240f7fbfc8615be003ecb80323f9f19",
     "notes": [
-      "Nouveau coach : tous les chiffres (programme, allures, prévisions, comptes rendus) viennent d’un seul calcul, le même sur chaque écran.",
-      "Prévision de course stable : elle ne bouge plus chaque matin, seulement après une sortie, une course, un changement de ton profil ou à une étape datée, avec la raison.",
-      "Comptes rendus : séries d’efforts mieux lues (premier et dernier effort, récups, échauffement enregistré à part). « Je ne sais pas » ne donne plus de jugement de footing.",
-      "Club : plannings lus case par case, avec l’allure écrite par le club. Un jour à deux programmes ou « si pas de compétition » : tu choisis ta séance.",
-      "Club : « Pas d’entraînement » n’est plus pris pour une séance ; une compétition du club où tu n’es pas inscrit est une simple information."
+      "Comptes rendus : tes anciennes séances gardent leur compte rendu et leur séance prévue, même sans leur détail seconde par seconde (gardé pour les 20 dernières). Ceux déjà perdus ne reviennent pas.",
+      "Un jour avec un renfo et une sortie : la sortie garde son compte rendu. Le prévu d’un jour ne change plus après ta séance.",
+      "Page d’une course : le profil de cette course (et plus celui d’une autre) ; la fenêtre « Tes chances » est remplie, avec ta barrière la plus serrée.",
+      "Assistant : « Lancer » n’est plus proposé quand ta sortie du jour est faite ; un renfo fait le matin ne le cache pas pour ta séance du soir.",
+      "« C’était une course » n’est plus proposé pour une course de ton programme. « Une course longue pour toi » seulement pour une course longue."
     ]
   },
   "ouvert": true,
