@@ -6,16 +6,16 @@
   ],
   "revoked": [],
   "latest": {
-    "version": "4.7.54",
-    "code": 40754,
-    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.54/star-coach.apk",
-    "sha256": "ebecd648dcc31f426cf3e4ec196012432b7c0351b8e59b2b0aa5bc55356286e7",
+    "version": "4.7.57",
+    "code": 40757,
+    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.57/star-coach.apk",
+    "sha256": "7de46ef60326f210170b337ed80b54eb51f55af76346ded6affc9ec3e0ac53ac",
     "notes": [
-      "Une sortie sans aucun effort un jour de séance est reconnue comme un footing à la place de la séance prévue : plus de « 1 effort sur 16 » ni de question, et plus le nom « Club ».",
-      "Quand tu réponds deux fois en décrivant tes efforts (« 2 blocs de 7 × 30\" »), l’appli garde ta dernière réponse au lieu d’additionner les deux.",
-      "Compte rendu d’une course : ton temps officiel, l’écart avec le temps prévu (le même que sur la page de la course), ton record, la distance de ta montre, et ta course d’avant sur la même distance.",
-      "Une sortie partie loin de ton heure habituelle du club (le matin d’un jour de club du soir) n’est plus lue comme la séance du club : le compte rendu dit ce que tu as vraiment fait.",
-      "Cardio qui chute d’un coup pendant un arrêt : l’appli le signale en tête du compte rendu, et te conseille d’en parler à un médecin si tu as senti ton cardio s’emballer."
+      "Programme : ta sortie longue ne change plus d’un jour à l’autre sans raison ; l’objectif de la semaine est la somme des séances prévues.",
+      "Préparation : chaque semaine compte pareil ; un jour de repos ne fait plus baisser le pourcentage.",
+      "Après une course longue, Ma forme dit « Récupération » au lieu d’une alerte ; la course n’est plus comptée comme de l’intensité.",
+      "Pas de renfo jambes la semaine d’une course de plus de 15 km, ni 2 jours avant une plus courte. 2 à 3 jours de footings courts après un 10 km.",
+      "Club : « 95% VMA » écrit en allure, et ton groupe de VMA choisi seul. Un seul passage rapide : la sortie reste un « Footing »."
     ]
   },
   "dev": {
