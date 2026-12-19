@@ -6,16 +6,16 @@
   ],
   "revoked": [],
   "latest": {
-    "version": "4.7.57",
-    "code": 40757,
-    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.57/star-coach.apk",
-    "sha256": "7de46ef60326f210170b337ed80b54eb51f55af76346ded6affc9ec3e0ac53ac",
+    "version": "4.7.58",
+    "code": 40758,
+    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.58/star-coach.apk",
+    "sha256": "4cb74172cd0f0815c162910c27ca497b192983ad026df70ca6dbb557baacb472",
     "notes": [
+      "Course en boucle à plusieurs tours : ton tracé repart de zéro à chaque tour, sur ta carte et chez les amis qui te suivent ; ils voient aussi « Fin du 1er tour » dans tes passages.",
+      "Suivre un ami en course : six cases (parcouru, chrono, arrivée, ce qui reste avec le D+, allure moyenne, cardio à la couleur de sa zone) ; à l’arrivée, son heure et son temps.",
+      "Alerte de chute : plus d’alarme si tu t’arrêtes debout ou assis ; en course, ni au départ, ni à un ravito, ni en fin de tour, ni après l’arrivée.",
       "Programme : ta sortie longue ne change plus d’un jour à l’autre sans raison ; l’objectif de la semaine est la somme des séances prévues.",
-      "Préparation : chaque semaine compte pareil ; un jour de repos ne fait plus baisser le pourcentage.",
-      "Après une course longue, Ma forme dit « Récupération » au lieu d’une alerte ; la course n’est plus comptée comme de l’intensité.",
-      "Pas de renfo jambes la semaine d’une course de plus de 15 km, ni 2 jours avant une plus courte. 2 à 3 jours de footings courts après un 10 km.",
-      "Club : « 95% VMA » écrit en allure, et ton groupe de VMA choisi seul. Un seul passage rapide : la sortie reste un « Footing »."
+      "Préparation : chaque semaine compte pareil ; un jour de repos ne fait plus baisser le pourcentage."
     ]
   },
   "dev": {
