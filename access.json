@@ -6,16 +6,16 @@
   ],
   "revoked": [],
   "latest": {
-    "version": "4.7.58",
-    "code": 40758,
-    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.58/star-coach.apk",
-    "sha256": "4cb74172cd0f0815c162910c27ca497b192983ad026df70ca6dbb557baacb472",
+    "version": "4.7.59",
+    "code": 40759,
+    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.59/star-coach.apk",
+    "sha256": "e49f1b2c232cb58605ac94bb46ec881f786aeae11ab166a45166830cea7812bd",
     "notes": [
-      "Course en boucle à plusieurs tours : ton tracé repart de zéro à chaque tour, sur ta carte et chez les amis qui te suivent ; ils voient aussi « Fin du 1er tour » dans tes passages.",
-      "Suivre un ami en course : six cases (parcouru, chrono, arrivée, ce qui reste avec le D+, allure moyenne, cardio à la couleur de sa zone) ; à l’arrivée, son heure et son temps.",
-      "Alerte de chute : plus d’alarme si tu t’arrêtes debout ou assis ; en course, ni au départ, ni à un ravito, ni en fin de tour, ni après l’arrivée.",
-      "Programme : ta sortie longue ne change plus d’un jour à l’autre sans raison ; l’objectif de la semaine est la somme des séances prévues.",
-      "Préparation : chaque semaine compte pareil ; un jour de repos ne fait plus baisser le pourcentage."
+      "Compte rendu d’une course : résultat (officiel, prévu, écart, place), tour par tour avec cardio et marche, ton avance sur le plan km par km, temps par zone cardio, conditions.",
+      "« À retenir » d’une course : départ trop rapide (avance et cardio du début), le tour ou le tronçon qui a coûté du temps et pourquoi, puis la suite.",
+      "Page d’une course : carte « Conditions de course » (chaleur, froid, pluie, boue, vent, neige) à cocher d’un toucher ; la nuit est déjà connue de l’appli.",
+      "Assistant en course : départ trop rapide (plus de 5 % d’avance dans le premier tiers) redit à chaque km ; cardio jugé sur la moyenne du km, en zone 4 au-delà d’une heure de course.",
+      "Assistant : sur une course de plus d’une heure, cardio en zone 5 pendant une minute = annonce « ralentis, marche dans les montées » (au plus toutes les 3 min)."
     ]
   },
   "dev": {
