@@ -6,16 +6,16 @@
   ],
   "revoked": [],
   "latest": {
-    "version": "4.7.59",
-    "code": 40759,
-    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.59/star-coach.apk",
-    "sha256": "e49f1b2c232cb58605ac94bb46ec881f786aeae11ab166a45166830cea7812bd",
+    "version": "4.7.60",
+    "code": 40760,
+    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.60/star-coach.apk",
+    "sha256": "7a5bf1dc3d2c45bb3bc04c3feb4dc577631ea62e1e88a4cc51fa17121ecb2da3",
     "notes": [
-      "Compte rendu d’une course : résultat (officiel, prévu, écart, place), tour par tour avec cardio et marche, ton avance sur le plan km par km, temps par zone cardio, conditions.",
-      "« À retenir » d’une course : départ trop rapide (avance et cardio du début), le tour ou le tronçon qui a coûté du temps et pourquoi, puis la suite.",
-      "Page d’une course : carte « Conditions de course » (chaleur, froid, pluie, boue, vent, neige) à cocher d’un toucher ; la nuit est déjà connue de l’appli.",
-      "Assistant en course : départ trop rapide (plus de 5 % d’avance dans le premier tiers) redit à chaque km ; cardio jugé sur la moyenne du km, en zone 4 au-delà d’une heure de course.",
-      "Assistant : sur une course de plus d’une heure, cardio en zone 5 pendant une minute = annonce « ralentis, marche dans les montées » (au plus toutes les 3 min)."
+      "Séances guidées par la montre : un appui de trop sur le bouton tour ne coupe plus un effort en deux, et les efforts faits avant ton premier appui sont comptés.",
+      "Club : « 95% » écrit seul dans une séance de VMA est lu comme 95 % de ta VMA, et écrit en allure.",
+      "Zone d’endurance : après ta réponse à « la mesurer à nouveau ? », la question ne revient pas avant 4 semaines.",
+      "Séance du club : l’allure n’est plus écrite deux fois et le nom d’une étape n’est plus coupé. Ma forme dit quand une course compte dans tes 7 derniers jours.",
+      "Course en relief : ton avance sur le plan (compte rendu et Assistant) tient compte du dénivelé km par km ; avant, une descente passait pour de l’avance et une côte pour du retard."
     ]
   },
   "dev": {
