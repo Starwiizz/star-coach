@@ -19,17 +19,17 @@
     ]
   },
   "dev": {
-    "version": "4.7.61",
-    "code": 40761,
-    "build": "b349",
-    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.61/star-coach.apk",
-    "sha256": "d8c564a5c974f362b61e19bf2183dd8421510aaec499a05246d2a86c1cac9ea0",
+    "version": "4.7.62",
+    "code": 40762,
+    "build": "b350",
+    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.62/star-coach.apk",
+    "sha256": "527ef2a8993c5a501cf112d26ef4d01dc6942f7ef95a5f30eeaf990187221a9e",
     "notes": [
+      "Records : une course plus longue que sa distance garde son temps officiel, et ton record est ton passage à la distance (Tacan : 48:49 au 10ᵉ km, 51:27 pour 10,45 km).",
+      "Course terminée : « Compte rendu de la course » ouvre ton compte rendu, et l’écart avec ton temps visé s’affiche, même quand la course a été reliée seule à ta sortie.",
       "Course : ton temps visé (choisi sur la piste de la course) sert partout, au plan de course, à l’Assistant et au compte rendu ; avant, le compte rendu te comparait au temps le plus probable.",
       "Séances guidées par la montre : un appui de trop sur le bouton tour ne coupe plus un effort en deux, et les efforts faits avant ton premier appui sont comptés.",
-      "Club : « 95% » écrit seul dans une séance de VMA est lu comme 95 % de ta VMA, et écrit en allure.",
-      "Zone d’endurance : après ta réponse à « la mesurer à nouveau ? », la question ne revient pas avant 4 semaines.",
-      "Séance du club : l’allure n’est plus écrite deux fois et le nom d’une étape n’est plus coupé. Ma forme dit quand une course compte dans tes 7 derniers jours."
+      "Club : « 95% » écrit seul dans une séance de VMA est lu comme 95 % de ta VMA, et écrit en allure."
     ]
   },
   "ouvert": true,
