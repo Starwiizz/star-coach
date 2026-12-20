@@ -19,17 +19,17 @@
     ]
   },
   "dev": {
-    "version": "4.7.62",
-    "code": 40762,
-    "build": "b350",
-    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.62/star-coach.apk",
-    "sha256": "527ef2a8993c5a501cf112d26ef4d01dc6942f7ef95a5f30eeaf990187221a9e",
+    "version": "4.7.63",
+    "code": 40763,
+    "build": "b351",
+    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.63/star-coach.apk",
+    "sha256": "cbd16c180a2b4bf2f5fc71c6bee652841f871ca1710e30511508a03f0f99370a",
     "notes": [
+      "Course plus longue que sa distance (Tacan : 10,45 km) : prévisions et allures partent de ton passage au 10ᵉ km (48:49), et un seul écart à distance égale.",
       "Records : une course plus longue que sa distance garde son temps officiel, et ton record est ton passage à la distance (Tacan : 48:49 au 10ᵉ km, 51:27 pour 10,45 km).",
       "Course terminée : « Compte rendu de la course » ouvre ton compte rendu, et l’écart avec ton temps visé s’affiche, même quand la course a été reliée seule à ta sortie.",
       "Course : ton temps visé (choisi sur la piste de la course) sert partout, au plan de course, à l’Assistant et au compte rendu ; avant, le compte rendu te comparait au temps le plus probable.",
-      "Séances guidées par la montre : un appui de trop sur le bouton tour ne coupe plus un effort en deux, et les efforts faits avant ton premier appui sont comptés.",
-      "Club : « 95% » écrit seul dans une séance de VMA est lu comme 95 % de ta VMA, et écrit en allure."
+      "Séances guidées par la montre : un appui de trop sur le bouton tour ne coupe plus un effort en deux, et les efforts faits avant ton premier appui sont comptés."
     ]
   },
   "ouvert": true,
