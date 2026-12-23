@@ -6,16 +6,16 @@
   ],
   "revoked": [],
   "latest": {
-    "version": "4.7.64",
-    "code": 40764,
-    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.64/star-coach.apk",
-    "sha256": "3a686940cd58e276148583c97592d91c7318b757065a5a50c5567fd5dbe2fb6e",
+    "version": "4.7.65",
+    "code": 40765,
+    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.65/star-coach.apk",
+    "sha256": "7d7848858cda19feccf1a062e3a3c33ad142422208caf39aa2953d2d9f991e77",
     "notes": [
+      "Chances de finir (course longue) : elles suivent ton entraînement. Le temps qui passe ne les fait plus baisser ; sauter plusieurs sorties longues ou t’arrêter, si.",
+      "Prévisions des courses longues : une ancienne sortie longue ne sort plus du calcul d’un seul coup, ton temps prévu ne change plus sans raison.",
       "Comptes rendus : « À retenir » dit maintenant si le but est atteint, ce qui ressort et quoi faire ensuite (footing, séance d’efforts, sortie longue).",
       "Après une course, ton coach te repose la question du club, même si tu avais dit non avant : rien de dur tant que ta récupération n’est pas finie.",
-      "« Demande à ton coach » connaît le premier jour où une séance dure est de nouveau possible après ta course, et s’y tient.",
-      "Compte rendu : une baisse de cardio (« redescend d’environ 15 bpm ») n’est plus coloriée comme un cardio, et les deux nombres d’une plage ont leur couleur.",
-      "Convertisseur d’allure : il n’affiche plus 2’00/km quand l’Accueil se redessine."
+      "« Demande à ton coach » connaît le premier jour où une séance dure est de nouveau possible après ta course, et s’y tient."
     ]
   },
   "dev": {
