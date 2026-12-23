@@ -6,16 +6,16 @@
   ],
   "revoked": [],
   "latest": {
-    "version": "4.7.63",
-    "code": 40763,
-    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.63/star-coach.apk",
-    "sha256": "cbd16c180a2b4bf2f5fc71c6bee652841f871ca1710e30511508a03f0f99370a",
+    "version": "4.7.64",
+    "code": 40764,
+    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.64/star-coach.apk",
+    "sha256": "3a686940cd58e276148583c97592d91c7318b757065a5a50c5567fd5dbe2fb6e",
     "notes": [
-      "Course plus longue que sa distance (Tacan : 10,45 km) : prévisions et allures partent de ton passage au 10ᵉ km (48:49), et un seul écart à distance égale.",
-      "Records : une course plus longue que sa distance garde son temps officiel, et ton record est ton passage à la distance (Tacan : 48:49 au 10ᵉ km, 51:27 pour 10,45 km).",
-      "Course terminée : « Compte rendu de la course » ouvre ton compte rendu, et l’écart avec ton temps visé s’affiche, même quand la course a été reliée seule à ta sortie.",
-      "Course : ton temps visé (choisi sur la piste de la course) sert partout, au plan de course, à l’Assistant et au compte rendu ; avant, le compte rendu te comparait au temps le plus probable.",
-      "Séances guidées par la montre : un appui de trop sur le bouton tour ne coupe plus un effort en deux, et les efforts faits avant ton premier appui sont comptés."
+      "Comptes rendus : « À retenir » dit maintenant si le but est atteint, ce qui ressort et quoi faire ensuite (footing, séance d’efforts, sortie longue).",
+      "Après une course, ton coach te repose la question du club, même si tu avais dit non avant : rien de dur tant que ta récupération n’est pas finie.",
+      "« Demande à ton coach » connaît le premier jour où une séance dure est de nouveau possible après ta course, et s’y tient.",
+      "Compte rendu : une baisse de cardio (« redescend d’environ 15 bpm ») n’est plus coloriée comme un cardio, et les deux nombres d’une plage ont leur couleur.",
+      "Convertisseur d’allure : il n’affiche plus 2’00/km quand l’Accueil se redessine."
     ]
   },
   "dev": {
