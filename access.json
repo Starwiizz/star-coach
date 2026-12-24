@@ -19,17 +19,17 @@
     ]
   },
   "dev": {
-    "version": "4.7.68",
-    "code": 40768,
-    "build": "b356",
-    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.68/star-coach.apk",
-    "sha256": "e5209c4cd65ba7bc3cfe2ee3d79da226b52e2c06f30629e0eb80b6f3524647e8",
+    "version": "4.7.69",
+    "code": 40769,
+    "build": "b357",
+    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.69/star-coach.apk",
+    "sha256": "5f96fd19a597311a8375b5b3f75f6900e19a4268795a43e8674f392d6c271f8d",
     "notes": [
+      "Une sortie n’est plus prise pour la séance du club quand elle ne l’est pas : plus d’effort inventé pendant ton échauffement.",
+      "Footing avec des accélérations un jour de club : l’appli le reconnaît seule, sans question, avec le détail de chaque accélération.",
+      "Quand tu fais autre chose que prévu, le compte rendu te parle de ce que tu as couru : il ne récite plus la séance prévue.",
       "Sortie longue dans l’Assistant : ajoute tes ravitos. Touche le profil ou « Ajouter un ravito » : l’endroit, le nom, eau ou à manger, et l’arrêt prévu. Il faut avoir choisi une trace.",
-      "« Mes ravitos » donne l’heure de passage à chacun et l’arrivée. Tes arrêts comptent dans la durée de la sortie.",
-      "En courant : ton prochain ravito avec la distance, le temps et le dénivelé qui restent. La voix te prévient 1 km avant : « Fontaine dans 1 kilomètre : remplis tes flasques ».",
-      "Tes amis et ta famille voient aussi ces ravitos quand ils te suivent pendant une sortie longue.",
-      "Lien de suivi pour ta famille, sans l’appli : compte à rebours avant le départ, puis carte, chiffres, profil, courbe de ton cardio et passages. Ils peuvent t’écrire ou t’envoyer un vocal."
+      "« Mes ravitos » donne l’heure de passage à chacun et l’arrivée. Tes arrêts comptent dans la durée de la sortie."
     ]
   },
   "ouvert": true,
