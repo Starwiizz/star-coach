@@ -19,17 +19,17 @@
     ]
   },
   "dev": {
-    "version": "4.7.66",
-    "code": 40766,
-    "build": "b354",
-    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.66/star-coach.apk",
-    "sha256": "4a17aad62828aa4ab5fc7cb2b3957aedd30450794268aeb7262b5cf5844ccbda",
+    "version": "4.7.67",
+    "code": 40767,
+    "build": "b355",
+    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.67/star-coach.apk",
+    "sha256": "178e2bd6908cb251ca99e5b946368cc6ecefed330031fe09e7fb542f4a5ff8f3",
     "notes": [
-      "Page d’une séance : la séance n’est plus écrite deux fois. Un titre court, puis le détail une seule fois, dans le tableau.",
-      "Chances de finir (course longue) : elles suivent ton entraînement. Le temps qui passe ne les fait plus baisser ; sauter plusieurs sorties longues ou t’arrêter, si.",
-      "Prévisions des courses longues : une ancienne sortie longue ne sort plus du calcul d’un seul coup, ton temps prévu ne change plus sans raison.",
-      "Comptes rendus : « À retenir » dit maintenant si le but est atteint, ce qui ressort et quoi faire ensuite (footing, séance d’efforts, sortie longue).",
-      "Après une course, ton coach te repose la question du club, même si tu avais dit non avant : rien de dur tant que ta récupération n’est pas finie."
+      "Lien de suivi pour ta famille, sans l’appli : compte à rebours avant le départ, puis carte, chiffres, profil, courbe de ton cardio et passages. Ils peuvent t’écrire ou t’envoyer un vocal.",
+      "Le lien se crée dans les 12 jours avant ta course. Ceux qui l’ont voient aussi ton cardio et ta batterie : c’est écrit avant de le partager.",
+      "Page « En direct » d’un ami : sa progression avec le profil coloré selon la pente, la courbe de son cardio s’il te le montre, et un tracé plus fin sur la carte.",
+      "Encouragements : plus de phrases toutes faites. Un message vocal (20 secondes) ou un message écrit.",
+      "Sortie longue dans l’Assistant : la trace choisie change le titre et la durée, « Terminer » garde tes réglages, et la durée se règle en heures et minutes."
     ]
   },
   "ouvert": true,
