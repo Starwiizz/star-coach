@@ -19,17 +19,17 @@
     ]
   },
   "dev": {
-    "version": "4.7.65",
-    "code": 40765,
-    "build": "b353",
-    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.65/star-coach.apk",
-    "sha256": "7d7848858cda19feccf1a062e3a3c33ad142422208caf39aa2953d2d9f991e77",
+    "version": "4.7.66",
+    "code": 40766,
+    "build": "b354",
+    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.66/star-coach.apk",
+    "sha256": "4a17aad62828aa4ab5fc7cb2b3957aedd30450794268aeb7262b5cf5844ccbda",
     "notes": [
+      "Page d’une séance : la séance n’est plus écrite deux fois. Un titre court, puis le détail une seule fois, dans le tableau.",
       "Chances de finir (course longue) : elles suivent ton entraînement. Le temps qui passe ne les fait plus baisser ; sauter plusieurs sorties longues ou t’arrêter, si.",
       "Prévisions des courses longues : une ancienne sortie longue ne sort plus du calcul d’un seul coup, ton temps prévu ne change plus sans raison.",
       "Comptes rendus : « À retenir » dit maintenant si le but est atteint, ce qui ressort et quoi faire ensuite (footing, séance d’efforts, sortie longue).",
-      "Après une course, ton coach te repose la question du club, même si tu avais dit non avant : rien de dur tant que ta récupération n’est pas finie.",
-      "« Demande à ton coach » connaît le premier jour où une séance dure est de nouveau possible après ta course, et s’y tient."
+      "Après une course, ton coach te repose la question du club, même si tu avais dit non avant : rien de dur tant que ta récupération n’est pas finie."
     ]
   },
   "ouvert": true,
