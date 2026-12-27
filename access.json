@@ -19,17 +19,17 @@
     ]
   },
   "dev": {
-    "version": "4.7.70",
-    "code": 40770,
-    "build": "b358",
-    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.70/star-coach.apk",
-    "sha256": "8bead4e50036d2f7c9da742897f72b8236ed5824898d3024a4c318577e4a936b",
+    "version": "4.7.71",
+    "code": 40771,
+    "build": "b359",
+    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.71/star-coach.apk",
+    "sha256": "9eff7ded8b003d279a70806062d24f3f5411adb29699abf079b421958d9cf638",
     "notes": [
-      "Programme : l’objectif de km de ta semaine est revenu, avec « Fin de semaine ≈ » : tes km déjà courus plus les séances qui restent.",
-      "Progrès : la courbe « Allure en endurance fondamentale » est revenue. Elle montre l’allure que tu cours vraiment quand ton cardio est dans ta zone d’endurance.",
-      "Un jour où tu n’ouvres pas l’appli garde maintenant la séance qui t’était annoncée, au lieu d’afficher « Repos ».",
-      "Une sortie n’est plus prise pour la séance du club quand elle ne l’est pas : plus d’effort inventé pendant ton échauffement.",
-      "Footing avec des accélérations un jour de club : l’appli le reconnaît seule, sans question, avec le détail de chaque accélération."
+      "Plan de course : touche une case d’alimentation (gels, solide, salé, caféine, eau, iso) : une fenêtre te donne l’heure et le km de chaque prise. Pour l’eau et l’iso : où remplir, et combien.",
+      "Sortie libre dans l’Assistant : choisis une trace GPX et tout se calcule, le temps, les montées, l’alimentation et tes ravitos.",
+      "Séance libre : ajoute son GPX en la créant, ou plus tard sur sa page. Tu as alors le même plan qu’une course.",
+      "Sortie longue déplacée au lendemain : elle reste au programme, même si ce jour-là aucune course n’était prévue.",
+      "Pendant une sortie, si l’appli se ferme, ton téléphone te prévient : « Sortie interrompue : touche pour reprendre »."
     ]
   },
   "ouvert": true,
