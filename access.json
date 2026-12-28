@@ -19,17 +19,17 @@
     ]
   },
   "dev": {
-    "version": "4.7.72",
-    "code": 40772,
-    "build": "b360",
-    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.72/star-coach.apk",
-    "sha256": "1417816afd5c7bdb67e4a193cf45d288ea68e0bf314179f9ddb5d48c03c65eaa",
+    "version": "4.7.73",
+    "code": 40773,
+    "build": "b361",
+    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.73/star-coach.apk",
+    "sha256": "4f45dc6e14d6a777a466b0a15c53c5bff84102c914fcda9a0c856d7048da816e",
     "notes": [
-      "Gels et eau calés sur tes ravitos : un gel qui tombe juste avant ou pendant un ravito où tu manges n’est pas annoncé. Le suivant compte à partir de ton vrai départ, les rappels de boire aussi.",
-      "Allure au kilomètre : le temps passé à l’arrêt n’est plus compté. « Kilomètre 13, en 7 minutes 47 sans ton arrêt. »",
-      "Fatigue : ton coach ne la confond plus avec une montée ou un arrêt. Il attend que l’allure baisse sur le plat avec un cardio qui monte ou, en montée, un cardio qui redescend moins bien qu’au début.",
-      "Aux trois quarts d’une sortie de 2 h ou plus : un encouragement dans ton casque, avec ce qu’il te reste.",
-      "Amis : « Prévenir quand m’encourager », à activer dans la fiche de ton ami. Il reçoit deux notifications au plus par sortie : quand tu fatigues, et aux trois quarts d’une longue sortie."
+      "Amis : toutes les courses de tes amis, chacune sur sa carte avec son temps visé. « Infos » ouvre son parcours et son plan de course complet.",
+      "« J’y serai » se coche ravito par ravito, course par course. La ligne d’alimentation devient alors « À lui donner », et « Itinéraire » reste toujours là.",
+      "Le jour de la course, sa carte passe en premier, en direct. « Suivre » montre la carte, sa progression, son cardio, puis son prochain ravito.",
+      "« Prochain ravito » : à quelle heure il arrive, dans combien de temps, sa marge sur la barrière, et quand être sur place si tu l’attends.",
+      "Plan de course pendant la course : ce qui est passé est grisé et coché, le tronçon en cours ressort avec ta position, le reste est à venir."
     ]
   },
   "ouvert": true,
