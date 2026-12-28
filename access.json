@@ -6,16 +6,16 @@
   ],
   "revoked": [],
   "latest": {
-    "version": "4.7.71",
-    "code": 40771,
-    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.71/star-coach.apk",
-    "sha256": "9eff7ded8b003d279a70806062d24f3f5411adb29699abf079b421958d9cf638",
+    "version": "4.7.72",
+    "code": 40772,
+    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.72/star-coach.apk",
+    "sha256": "1417816afd5c7bdb67e4a193cf45d288ea68e0bf314179f9ddb5d48c03c65eaa",
     "notes": [
-      "Plan de course : touche une case d’alimentation (gels, solide, salé, caféine, eau, iso) : une fenêtre te donne l’heure et le km de chaque prise. Pour l’eau et l’iso : où remplir, et combien.",
-      "Sortie libre dans l’Assistant : choisis une trace GPX et tout se calcule, le temps, les montées, l’alimentation et tes ravitos.",
-      "Séance libre : ajoute son GPX en la créant, ou plus tard sur sa page. Tu as alors le même plan qu’une course.",
-      "Sortie longue déplacée au lendemain : elle reste au programme, même si ce jour-là aucune course n’était prévue.",
-      "Pendant une sortie, si l’appli se ferme, ton téléphone te prévient : « Sortie interrompue : touche pour reprendre »."
+      "Gels et eau calés sur tes ravitos : un gel qui tombe juste avant ou pendant un ravito où tu manges n’est pas annoncé. Le suivant compte à partir de ton vrai départ, les rappels de boire aussi.",
+      "Allure au kilomètre : le temps passé à l’arrêt n’est plus compté. « Kilomètre 13, en 7 minutes 47 sans ton arrêt. »",
+      "Fatigue : ton coach ne la confond plus avec une montée ou un arrêt. Il attend que l’allure baisse sur le plat avec un cardio qui monte ou, en montée, un cardio qui redescend moins bien qu’au début.",
+      "Aux trois quarts d’une sortie de 2 h ou plus : un encouragement dans ton casque, avec ce qu’il te reste.",
+      "Amis : « Prévenir quand m’encourager », à activer dans la fiche de ton ami. Il reçoit deux notifications au plus par sortie : quand tu fatigues, et aux trois quarts d’une longue sortie."
     ]
   },
   "dev": {
