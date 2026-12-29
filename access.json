@@ -19,17 +19,17 @@
     ]
   },
   "dev": {
-    "version": "4.7.74",
-    "code": 40774,
-    "build": "b362",
-    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.74/star-coach.apk",
-    "sha256": "3e89512dc9ac9d83f3b6e91fa2b15011028c6f9bb507061f18a86989a1e22a3e",
+    "version": "4.7.75",
+    "code": 40775,
+    "build": "b363",
+    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.75/star-coach.apk",
+    "sha256": "9f7457e9ba2233494906cfa60e82e150fb87e21441a20e9a0849af2d0f216ad3",
     "notes": [
-      "Amis : après une mise à jour, les courses d’un ami et les montées de son plan arrivent dès que vous ouvrez l’appli tous les deux, en moins d’une minute (avant : 6 minutes ou plus).",
-      "Règlement importé : l’arrivée n’est plus comptée comme un ravito, et un ravito sans kilomètre est signalé. « Mettre à jour » te demande son kilomètre pour l’ajouter au plan.",
-      "Plan de course : chaque profil est collé au ravito où il mène, pour toi, tes amis et le lien de suivi.",
-      "Amis : toutes les courses de tes amis, chacune sur sa carte avec son temps visé. « Infos » ouvre son parcours et son plan de course complet.",
-      "« J’y serai » se coche ravito par ravito, course par course. La ligne d’alimentation devient alors « À lui donner », et « Itinéraire » reste toujours là."
+      "Plan de course : gels, solide et salé ne tombent plus ensemble ni collés, plus de long moment sans rien, et toujours de l’eau avec l’iso.",
+      "Programme : quand une sortie longue glisse sur la semaine d’après et la charge trop, ton coach te propose de raccourcir la suivante.",
+      "Programme : après ta course objectif, les footings de récupération sont plus courts.",
+      "Programme : mettre à jour le règlement d’une course ne refait plus ta semaine, et une longue courue le lundi ne rallonge plus celle du dimanche suivant.",
+      "Sortie longue glissée au lendemain : la question du coach (footing à la place de la séance dure) reste posée le jour même, et la sortie compte comme faite dans l’analyse de la semaine."
     ]
   },
   "ouvert": true,
