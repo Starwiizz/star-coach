@@ -19,17 +19,17 @@
     ]
   },
   "dev": {
-    "version": "4.7.73",
-    "code": 40773,
-    "build": "b361",
-    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.73/star-coach.apk",
-    "sha256": "4f45dc6e14d6a777a466b0a15c53c5bff84102c914fcda9a0c856d7048da816e",
+    "version": "4.7.74",
+    "code": 40774,
+    "build": "b362",
+    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.74/star-coach.apk",
+    "sha256": "3e89512dc9ac9d83f3b6e91fa2b15011028c6f9bb507061f18a86989a1e22a3e",
     "notes": [
+      "Amis : après une mise à jour, les courses d’un ami et les montées de son plan arrivent dès que vous ouvrez l’appli tous les deux, en moins d’une minute (avant : 6 minutes ou plus).",
+      "Règlement importé : l’arrivée n’est plus comptée comme un ravito, et un ravito sans kilomètre est signalé. « Mettre à jour » te demande son kilomètre pour l’ajouter au plan.",
+      "Plan de course : chaque profil est collé au ravito où il mène, pour toi, tes amis et le lien de suivi.",
       "Amis : toutes les courses de tes amis, chacune sur sa carte avec son temps visé. « Infos » ouvre son parcours et son plan de course complet.",
-      "« J’y serai » se coche ravito par ravito, course par course. La ligne d’alimentation devient alors « À lui donner », et « Itinéraire » reste toujours là.",
-      "Le jour de la course, sa carte passe en premier, en direct. « Suivre » montre la carte, sa progression, son cardio, puis son prochain ravito.",
-      "« Prochain ravito » : à quelle heure il arrive, dans combien de temps, sa marge sur la barrière, et quand être sur place si tu l’attends.",
-      "Plan de course pendant la course : ce qui est passé est grisé et coché, le tronçon en cours ressort avec ta position, le reste est à venir."
+      "« J’y serai » se coche ravito par ravito, course par course. La ligne d’alimentation devient alors « À lui donner », et « Itinéraire » reste toujours là."
     ]
   },
   "ouvert": true,
