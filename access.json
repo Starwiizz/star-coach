@@ -6,16 +6,16 @@
   ],
   "revoked": [],
   "latest": {
-    "version": "4.7.75",
-    "code": 40775,
-    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.75/star-coach.apk",
-    "sha256": "9f7457e9ba2233494906cfa60e82e150fb87e21441a20e9a0849af2d0f216ad3",
+    "version": "4.7.76",
+    "code": 40776,
+    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.76/star-coach.apk",
+    "sha256": "c0def73ed7c3a63e374b50eb93dfffac0dc8fe1ab83ed51b8397966bae214fbc",
     "notes": [
-      "Plan de course : gels, solide et salé ne tombent plus ensemble ni collés, plus de long moment sans rien, et toujours de l’eau avec l’iso.",
-      "Programme : quand une sortie longue glisse sur la semaine d’après et la charge trop, ton coach te propose de raccourcir la suivante.",
-      "Programme : après ta course objectif, les footings de récupération sont plus courts.",
-      "Programme : mettre à jour le règlement d’une course ne refait plus ta semaine, et une longue courue le lundi ne rallonge plus celle du dimanche suivant.",
-      "Sortie longue glissée au lendemain : la question du coach (footing à la place de la séance dure) reste posée le jour même, et la sortie compte comme faite dans l’analyse de la semaine."
+      "Historique : chaque séance porte le même nom dans la liste et sur sa page.",
+      "Ma forme : juste après une grosse sortie longue, « Après ta longue » et un conseil de récupération, au lieu de « Charge basse ».",
+      "Programme : les footings restent plus courts que la sortie longue de la semaine.",
+      "Charge : quelques accélérations dans un footing facile ne comptent plus comme une séance dure.",
+      "Séance du club faite un jour où l’appli n’a pas été ouverte : le prévu du planning est retrouvé, plus de « Repos »."
     ]
   },
   "dev": {
