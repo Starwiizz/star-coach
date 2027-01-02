@@ -6,16 +6,16 @@
   ],
   "revoked": [],
   "latest": {
-    "version": "4.7.76",
-    "code": 40776,
-    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.76/star-coach.apk",
-    "sha256": "c0def73ed7c3a63e374b50eb93dfffac0dc8fe1ab83ed51b8397966bae214fbc",
+    "version": "4.7.77",
+    "code": 40777,
+    "apk": "https://github.com/Starwiizz/star-coach/releases/download/dev-4.7.77/star-coach.apk",
+    "sha256": "6694b635323fe70211c591c261e2462430f9651496e0e82ed68db0e835cab292",
     "notes": [
-      "Historique : chaque séance porte le même nom dans la liste et sur sa page.",
-      "Ma forme : juste après une grosse sortie longue, « Après ta longue » et un conseil de récupération, au lieu de « Charge basse ».",
-      "Programme : les footings restent plus courts que la sortie longue de la semaine.",
-      "Charge : quelques accélérations dans un footing facile ne comptent plus comme une séance dure.",
-      "Séance du club faite un jour où l’appli n’a pas été ouverte : le prévu du planning est retrouvé, plus de « Repos »."
+      "Accueil : « Planning du club », les séances et les courses du mois, Route ou Trail. Touche le titre pour l’ouvrir ; elle se déplace ou s’enlève dans « Personnaliser l’accueil ».",
+      "Amis : touche un jour de vos deux semaines pour voir le détail de ta séance et de la sienne.",
+      "Import du planning du club : une barre montre que la lecture est en cours. Si tu quittes l’appli, elle reprend à la prochaine ouverture.",
+      "Club : les séances avec escaliers, chaise, blocs et récupérations en part de l’effort (« r 1/3 te ») sont lues en entier.",
+      "Historique : chaque séance porte le même nom dans la liste et sur sa page."
     ]
   },
   "dev": {
